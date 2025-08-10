@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>ProFlight Rentals</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script>
+            tailwind.config = {
+                theme: {
+                    extend: {
+                        colors: {
+                            "proflight-white": "#ffffff",
+                        },
+                    },
+                },
+            };
+        </script>
+    </head>
+    <body>
+        <div class="flex flex-col items-center bg-proflight-white min-h-screen">
+            <div class="max-w-4xl mx-auto px-4 py-12">
+                <h1 class="text-4xl font-bold text-center mb-8 text-gray-800">
+                    ProFlight Rentals
+                </h1>
+                <p class="text-lg text-center text-gray-600 mb-12">
+                    Premium mobile device rental services
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h2 class="text-xl font-semibold mb-4">
+                            Legal Information
+                        </h2>
+                        <ul class="space-y-2">
+                            <li>
+                                <a
+                                    href="/privacy-policy/"
+                                    class="text-blue-600 hover:underline"
+                                >
+                                    Privacy Policy
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h2 class="text-xl font-semibold mb-4">Contact</h2>
+                        <p class="text-gray-600 mb-2">
+                            Email:
+                            <a
+                                href="mailto:support@proflightrentals.com"
+                                class="text-blue-600 hover:underline"
+                                >support@proflightrentals.com</a
+                            >
+                        </p>
+                        <p class="text-gray-600">
+                            Website:
+                            <a
+                                href="https://proflight.netlify.com"
+                                class="text-blue-600 hover:underline"
+                                >https://www.proflightrentals.com</a
+                            >
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
